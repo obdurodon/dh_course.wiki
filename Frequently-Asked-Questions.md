@@ -1,3 +1,3 @@
-Welcome to the dh_course wiki!
+# Welcome to the dh_course wiki!
 
-How the heck do we use a wiki?
+1. How the heck do we use a wiki?
