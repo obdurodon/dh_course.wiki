@@ -3,7 +3,7 @@
 Questions are sorted below by topic, in the order covered in the course.  If you have a question not covered here, make sure to ask it on the Issues board.
 
 ### XML
-* <a name="overlap">How do I deal with overlapping elements?</a>
+* [How do I deal with overlapping elements?](#overlap)
 \
 \
 \
@@ -50,5 +50,5 @@ Questions are sorted below by topic, in the order covered in the course.  If you
 \
 \
 \
+<a name="overlap">How do I deal with overlapping elements?</a>
 
-[How do I deal with overlapping elements?](#overlap)
