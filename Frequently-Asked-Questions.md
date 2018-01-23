@@ -51,7 +51,7 @@ Questions are sorted below by topic, in the order covered in the course.  If you
 \
 \
 ### Answers
-#### <a name="overlap"></a>How do I deal with overlapping elements? by @djbpitt
+#### <a name="overlap"></a>How do I deal with overlapping elements? by [@djbpitt](https://github.com/djbpitt)
 Here are three approaches:
 
 * Fragmentation. If a theme shows up in several lines of a song, you may be able to tag it separately in each line. This is sensible if you don't need to pay attention to the continuity, that is, at whether, for example, the references to, say, "love" in lines 2 and 3 should be considered one long reference or two short ones.
