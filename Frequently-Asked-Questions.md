@@ -82,17 +82,17 @@ If you're thinking that none of these is particularly satisfactory, welcome to t
 \
 #### <a name="greedy"></a> What do we mean by "greedy" and "lazy" repetition?
    
-   When an expression in Regular Expressions is described as "greedy" that means that it will match as aggressively as possible when finding matches to the string in your "Find" window. For example, if you searched for quotes by typing ".+" (with 'dot matches all' checked) and you had a sample text like the one below:
+   When an expression in Regular Expressions is described as *greedy* that means that it will match as aggressively as possible when finding matches to the string in your "Find" window. For example, if you searched for quotes by typing `".+"` (with 'dot matches all' checked) and you had a sample text like the one below:
 
 
-"Hey, how's it going?" he asked.
-"I'm doing just fine! How are you?"
+   "Hey, how's it going?" he asked.
+   "I'm doing just fine! How are you?"
 
 
-   The "greedy" expression will find the first instance of quotation marks and won't stop until the very last one, which includes multiple quotes simultaneously in addition to text that *isn't* a quote. If you were to try this on a novel, for example, there would only be one match and it would extend *all the way* from the first set of quotation marks all the way to the last in the entire work.
+   The *greedy* expression will find the first instance of quotation marks and won't stop until the very last one, which includes multiple quotes simultaneously in addition to text that isn't a quote. If you were to try this on a novel, for example, there would only be one match and it would extend all the way from the first set of quotation marks all the way to the last in the entire work.
 
    The way to combat overly greedy expressions is to make them lazy. That is to say, instead of using a greedy expression to capture as much as possible, use instead a lazy expression that will capture as little as possible. In Regex, the way to make a greedy character (most commonly the dot) lazy is with a question mark in the expression. A lazy expression to match individual quotes, like the ones above, will look like this:
 
- ".+?"
+ `".+?"`
 
    The question mark after the repetition indicator is telling the computer to match the first instance of quotation marks that it finds and continue only until it finds a second set. This feature is especially helpful when tagging any type of string of text that can occupy more than a single line of text, which is extremely common in many of the documents we work with!
